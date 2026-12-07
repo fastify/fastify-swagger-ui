@@ -85,7 +85,7 @@
     "tstyche": "^7.0.0"
   },
   "dependencies": {
-    "@fastify/static": "^10.1.0",
+    "@fastify/static": "^11.0.0",
     "fastify-plugin": "^6.0.0",
     "openapi-types": "^12.1.3",
     "rfdc": "^1.3.1",
