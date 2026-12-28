@@ -82,7 +82,7 @@
     "neostandard": "^0.13.0",
     "qs": "^6.12.1",
     "swagger-ui-dist": "5.34.0",
-    "tstyche": "^7.0.0"
+    "tstyche": "^8.0.0"
   },
   "dependencies": {
     "@fastify/static": "^11.0.0",
